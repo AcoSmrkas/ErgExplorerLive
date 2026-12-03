@@ -1,6 +1,6 @@
 /* eslint-disable */
 // @ts-nocheck
-// Copied unchanged from ErgExplorer app/scripts/addresses/contract-names.js (5109475). See $lib/common/contracts.ts.
+// Copied unchanged from ErgExplorer app/scripts/addresses/contract-names.js (8479856). See $lib/common/contracts.ts.
 import { CRUX_TEMPLATES, DUCKPOOLS_TEMPLATES, EPERPS_TEMPLATES, ERGO_MIXER_TEMPLATES, ERGONAMES_TEMPLATES, ERGOPAD_STAKING_TEMPLATES, ERGODEX_CL_TEMPLATES, ERGORAFFLE_TEMPLATES, LITHOS_LOCK_TEMPLATES, LITHOS_POOL_TEMPLATES, LITHOS_TEMPLATES, MACHINA_TEMPLATES, MEW_V2_TEMPLATES, ORACLE_POOL_V1_TEMPLATES, ORACLE_POOL_V2_TEMPLATES, PAIDEIA_TEMPLATES, ROSEN_TEMPLATES, THE_FIELD_TEMPLATES, SPECTRUM_TEMPLATES, SWAP_TEMPLATES } from './constants.js?v=11';
 
 // The name each known contract shows under: [protocol, templates by role, name by role, roles
