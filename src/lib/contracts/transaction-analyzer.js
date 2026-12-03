@@ -1,6 +1,6 @@
 /* eslint-disable */
 // @ts-nocheck
-// Copied unchanged from ErgExplorer app/scripts/addresses/transaction-analyzer.js (3b4eb2e). See $lib/common/contracts.ts.
+// Copied unchanged from ErgExplorer app/scripts/addresses/transaction-analyzer.js (73f4636). See $lib/common/contracts.ts.
 import { LITHOS_TEMPLATES, TxInOut, TxType } from './constants.js?v=11';
 import { CONTRACT_TEMPLATES } from './contract-names.js?v=10';
 
