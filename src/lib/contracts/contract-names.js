@@ -1,7 +1,7 @@
 /* eslint-disable */
 // @ts-nocheck
-// Copied unchanged from ErgExplorer app/scripts/addresses/contract-names.js (74db32d). See $lib/common/contracts.ts.
-import { CRUX_TEMPLATES, DUCKPOOLS_TEMPLATES, EPERPS_TEMPLATES, ERGO_MIXER_TEMPLATES, ERGONAMES_TEMPLATES, ERGOPAD_STAKING_TEMPLATES, ERGODEX_CL_TEMPLATES, ERGORAFFLE_TEMPLATES, LITHOS_LOCK_TEMPLATES, LITHOS_POOL_TEMPLATES, LITHOS_TEMPLATES, MACHINA_TEMPLATES, MEW_V2_TEMPLATES, ORACLE_POOL_V1_TEMPLATES, ORACLE_POOL_V2_TEMPLATES, PAIDEIA_TEMPLATES, ROSEN_TEMPLATES, THE_FIELD_TEMPLATES, SPECTRUM_TEMPLATES, SWAP_TEMPLATES } from './constants.js?v=10';
+// Copied unchanged from ErgExplorer app/scripts/addresses/contract-names.js (3b4eb2e). See $lib/common/contracts.ts.
+import { CRUX_TEMPLATES, DUCKPOOLS_TEMPLATES, EPERPS_TEMPLATES, ERGO_MIXER_TEMPLATES, ERGONAMES_TEMPLATES, ERGOPAD_STAKING_TEMPLATES, ERGODEX_CL_TEMPLATES, ERGORAFFLE_TEMPLATES, LITHOS_LOCK_TEMPLATES, LITHOS_POOL_TEMPLATES, LITHOS_TEMPLATES, MACHINA_TEMPLATES, MEW_V2_TEMPLATES, ORACLE_POOL_V1_TEMPLATES, ORACLE_POOL_V2_TEMPLATES, PAIDEIA_TEMPLATES, ROSEN_TEMPLATES, THE_FIELD_TEMPLATES, SPECTRUM_TEMPLATES, SWAP_TEMPLATES } from './constants.js?v=11';
 
 // The name each known contract shows under: [protocol, templates by role, name by role, roles
 // whose entries are exact trees rather than templates]. Addresses are labelled with these names
@@ -54,7 +54,8 @@ const CONTRACT_NAME_GROUPS = [
 	}],
 	['Mew Finance', MEW_V2_TEMPLATES, {
 		N2T_POOL: 'Mew V2 Pool ERG-Token',
-		T2T_POOL: 'Mew V2 Pool Token-Token'
+		T2T_POOL: 'Mew V2 Pool Token-Token',
+		SWAP_ORDER: 'Mew V2 Swap Order'
 	}],
 	['ErgoRaffle', ERGORAFFLE_TEMPLATES, {
 		SERVICE: 'ErgoRaffle Service',

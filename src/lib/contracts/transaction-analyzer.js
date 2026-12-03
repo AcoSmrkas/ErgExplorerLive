@@ -1,8 +1,8 @@
 /* eslint-disable */
 // @ts-nocheck
-// Copied unchanged from ErgExplorer app/scripts/addresses/transaction-analyzer.js (74db32d). See $lib/common/contracts.ts.
-import { LITHOS_TEMPLATES, TxInOut, TxType } from './constants.js?v=10';
-import { CONTRACT_TEMPLATES } from './contract-names.js?v=9';
+// Copied unchanged from ErgExplorer app/scripts/addresses/transaction-analyzer.js (3b4eb2e). See $lib/common/contracts.ts.
+import { LITHOS_TEMPLATES, TxInOut, TxType } from './constants.js?v=11';
+import { CONTRACT_TEMPLATES } from './contract-names.js?v=10';
 
 /**
  * Determine transaction type based on input/output address types
